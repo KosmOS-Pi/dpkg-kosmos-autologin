@@ -1,7 +1,8 @@
 Source: kosmos-autologin
 Section: misc
 Priority: optional
-Maintainer: Matteo Piscitelli <matteo@matteopiscitelli.it>
+Maintainer: KosmOS Packaging Team <packages@kosmos-pi.org>
+Uploaders: Matteo Piscitelli <matteo@kosmos-pi.org>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.5.1
 Homepage: https://kosmos-pi.org
